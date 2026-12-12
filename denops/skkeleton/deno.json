@@ -4,7 +4,7 @@
     "@core/unknownutil": "jsr:@core/unknownutil@^4.3.0",
     "@denops/std": "jsr:@denops/std@^8.2.0",
     "@denops/test": "jsr:@denops/test@^4.0.0",
-    "@geolonia/japanese-numeral": "npm:@geolonia/japanese-numeral@^1.1.0",
+    "@geolonia/japanese-numeral": "npm:@geolonia/japanese-numeral@^1.1.1",
     "@lambdalisue/import-map-importer": "jsr:@lambdalisue/import-map-importer@^0.5.1",
     "@std/assert": "jsr:@std/assert@^1.0.19",
     "@std/async": "jsr:@std/async@^1.5.1",
